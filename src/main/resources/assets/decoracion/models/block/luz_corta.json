@@ -1,8 +1,9 @@
 {
   "parent": "block/block",
+  "ambientocclusion": false,
   "textures": {
-    "negro": "decoracion:block/negro",
     "vidrio": "decoracion:block/vidrio",
+    "negro": "decoracion:block/negro",
     "particle": "decoracion:block/negro"
   },
   "elements": [
@@ -36,7 +37,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -68,7 +70,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -100,7 +103,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -132,7 +136,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -296,7 +301,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -328,7 +334,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -360,7 +367,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -392,7 +400,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -424,7 +433,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -456,7 +466,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -488,7 +499,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -520,7 +532,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -552,7 +565,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -584,7 +598,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -616,7 +631,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
@@ -648,7 +664,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     }
   ]
 }

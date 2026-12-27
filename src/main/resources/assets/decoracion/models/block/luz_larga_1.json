@@ -1,5 +1,6 @@
 {
   "parent": "block/block",
+  "ambientocclusion": false,
   "textures": {
     "negro": "decoracion:block/negro",
     "luz": "decoracion:block/luz",
@@ -36,7 +37,8 @@
         "down": {
           "texture": "#negro"
         }
-      }
+      },
+      "shade": false
     },
     {
       "from": [
