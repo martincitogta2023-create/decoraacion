@@ -1,10 +1,8 @@
 {
   "parent": "block/block",
   "textures": {
-    "negro_claro": "decoracion:block/negro_claro",
     "negro": "decoracion:block/negro",
     "luz": "decoracion:block/luz",
-    "luz_claro": "decoracion:block/luz_claro",
     "particle": "decoracion:block/negro"
   },
   "elements": [
@@ -33,7 +31,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro_claro"
+          "texture": "#negro"
         },
         "down": {
           "texture": "#negro"
@@ -65,7 +63,7 @@
           "texture": "#luz"
         },
         "up": {
-          "texture": "#luz_claro"
+          "texture": "#luz"
         },
         "down": {
           "texture": "#luz"

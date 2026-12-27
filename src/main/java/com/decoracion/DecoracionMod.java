@@ -18,12 +18,12 @@ public class DecoracionMod {
     private static final List<RegistryObject<Item>> TODOS = new ArrayList<>();
 
     static {
-        registrar("camara_pared", 5, 7, 0, 11, 15, 15, 0, false);
-        registrar("camara_esquina", 0,6,0,14,16,14, 0, true);
-        registrar("megafono_negro", 2,2,0,14,14,14, 0, false);
-        registrar("megafono_blanco", 2,2,0,14,14,14, 0, false);
+        registrar("camara_pared", 3, 6, 0, 13, 16, 16, 0, false);
+        registrar("camara_esquina", 0, 5, 0, 16, 16, 16, 0, true);
+        registrar("megafono_negro", 2, 1, 0, 14, 16, 16, 0, false);
+        registrar("megafono_blanco", 2, 1, 0, 14, 16, 16, 0, false);
         registrar("luz_larga", 0,6,0,16,10,3, 0, false);
-        registrar("luz_corta", 2, 4, 0, 14, 12, 3, 0, false);
+        registrar("luz_corta", 0, 3, 0, 16, 13, 7, 0, false);
     }
 
     private static void registrar(String nombre, int x1, int y1, int z1, int x2, int y2, int z2,

@@ -1,8 +1,8 @@
 {
   "parent": "block/block",
   "textures": {
-    "luz": "decoracion:block/luz",
     "negro": "decoracion:block/negro",
+    "luz": "decoracion:block/luz",
     "particle": "decoracion:block/negro"
   },
   "elements": [
