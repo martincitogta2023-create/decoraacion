@@ -8,6 +8,15 @@
           "type": "minecraft:item",
           "name": "decoracion:luz_larga"
         }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "decoracion:luz_larga",
+          "properties": {
+            "part": "0"
+          }
+        }
       ]
     }
   ]

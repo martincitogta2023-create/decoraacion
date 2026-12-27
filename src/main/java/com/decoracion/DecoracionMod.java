@@ -18,20 +18,26 @@ public class DecoracionMod {
     private static final List<RegistryObject<Item>> TODOS = new ArrayList<>();
 
     static {
-        registrar("camara_pared", 5,7,0,11,16,14, 0, false);
+        registrar("camara_pared", 5, 7, 0, 11, 15, 15, 0, false);
         registrar("camara_esquina", 0,6,0,14,16,14, 0, true);
         registrar("megafono_negro", 2,2,0,14,14,14, 0, false);
         registrar("megafono_blanco", 2,2,0,14,14,14, 0, false);
-        registrar("luz_larga", 0,6,0,16,10,3, 15, false);
-        registrar("luz_corta", 3,4,0,13,12,3, 15, false);
+        registrar("luz_larga", 0,6,0,16,10,3, 0, false);
+        registrar("luz_corta", 2, 4, 0, 14, 12, 3, 0, false);
     }
 
     private static void registrar(String nombre, int x1, int y1, int z1, int x2, int y2, int z2,
                                   int luz, boolean esquina) {
-        RegistryObject<Block> b = BLOQUES.register(nombre, () -> new DecoBlock(BlockBehaviour.Properties.of()
+        RegistryObject<Block> b = BLOQUES.register(nombre, () -> crear(nombre, BlockBehaviour.Properties.of()
                 .strength(1f).sound(SoundType.METAL).noOcclusion().noCollission().lightLevel(s -> luz),
                 new int[]{x1, y1, z1, x2, y2, z2}, esquina));
         TODOS.add(ITEMS.register(nombre, () -> new BlockItem(b.get(), new Item.Properties())));
+    }
+
+    private static Block crear(String nombre, BlockBehaviour.Properties p, int[] caja, boolean esquina) {
+        if (nombre.equals("luz_larga")) return new DobleBlock(p, caja);
+        if (nombre.equals("camara_pared") || nombre.startsWith("megafono")) return new LineaBlock(p, caja);
+        return new DecoBlock(p, caja, esquina);
     }
 
     public DecoracionMod() {

@@ -1,6 +1,7 @@
 {
   "parent": "block/block",
   "textures": {
+    "negro_claro": "decoracion:block/negro_claro",
     "negro": "decoracion:block/negro",
     "particle": "decoracion:block/negro"
   },
@@ -30,7 +31,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -62,7 +63,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -94,7 +95,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -126,7 +127,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -158,7 +159,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -190,7 +191,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -222,7 +223,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"
@@ -254,7 +255,7 @@
           "texture": "#negro"
         },
         "up": {
-          "texture": "#negro"
+          "texture": "#negro_claro"
         },
         "down": {
           "texture": "#negro"

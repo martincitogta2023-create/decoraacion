@@ -1,19 +1,35 @@
 {
   "variants": {
-    "facing=north": {
-      "model": "decoracion:block/luz_larga",
+    "facing=north,part=0": {
+      "model": "decoracion:block/luz_larga_0",
       "y": 0
     },
-    "facing=east": {
-      "model": "decoracion:block/luz_larga",
+    "facing=east,part=0": {
+      "model": "decoracion:block/luz_larga_0",
       "y": 90
     },
-    "facing=south": {
-      "model": "decoracion:block/luz_larga",
+    "facing=south,part=0": {
+      "model": "decoracion:block/luz_larga_0",
       "y": 180
     },
-    "facing=west": {
-      "model": "decoracion:block/luz_larga",
+    "facing=west,part=0": {
+      "model": "decoracion:block/luz_larga_0",
+      "y": 270
+    },
+    "facing=north,part=1": {
+      "model": "decoracion:block/luz_larga_1",
+      "y": 0
+    },
+    "facing=east,part=1": {
+      "model": "decoracion:block/luz_larga_1",
+      "y": 90
+    },
+    "facing=south,part=1": {
+      "model": "decoracion:block/luz_larga_1",
+      "y": 180
+    },
+    "facing=west,part=1": {
+      "model": "decoracion:block/luz_larga_1",
       "y": 270
     }
   }

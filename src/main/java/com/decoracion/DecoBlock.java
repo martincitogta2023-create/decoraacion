@@ -11,7 +11,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class DecoBlock extends HorizontalDirectionalBlock {
-    private final int[] c;
+    protected final int[] c;
     private final boolean esquina;
 
     public DecoBlock(Properties p, int[] caja, boolean esquina) {

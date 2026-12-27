@@ -1,0 +1,77 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "negro_claro": "decoracion:block/negro_claro",
+    "negro": "decoracion:block/negro",
+    "luz": "decoracion:block/luz",
+    "luz_claro": "decoracion:block/luz_claro",
+    "particle": "decoracion:block/negro"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        6,
+        0
+      ],
+      "to": [
+        15.5,
+        10,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#negro"
+        },
+        "south": {
+          "texture": "#negro"
+        },
+        "east": {
+          "texture": "#negro"
+        },
+        "west": {
+          "texture": "#negro"
+        },
+        "up": {
+          "texture": "#negro_claro"
+        },
+        "down": {
+          "texture": "#negro"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        6.5,
+        1
+      ],
+      "to": [
+        15,
+        9.5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#luz"
+        },
+        "south": {
+          "texture": "#luz"
+        },
+        "east": {
+          "texture": "#luz"
+        },
+        "west": {
+          "texture": "#luz"
+        },
+        "up": {
+          "texture": "#luz_claro"
+        },
+        "down": {
+          "texture": "#luz"
+        }
+      },
+      "shade": false
+    }
+  ]
+}
