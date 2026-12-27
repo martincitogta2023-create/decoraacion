@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "decoracion:block/megafono_negro",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "decoracion:block/megafono_negro",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "decoracion:block/megafono_negro",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "decoracion:block/megafono_negro",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "decoracion:block/luz_larga",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "decoracion:block/luz_larga",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "decoracion:block/luz_larga",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "decoracion:block/luz_larga",
+      "y": 270
+    }
+  }
+}
