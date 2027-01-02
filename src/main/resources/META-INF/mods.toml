@@ -2,6 +2,6 @@ modLoader="javafml"
 loaderVersion="[47,)"
 license="All Rights Reserved"
 [[mods]]
-modId="decoracion"
+modId="puertas"
 version="1.0.0"
-displayName="Decoracion"
+displayName="Puertas"
